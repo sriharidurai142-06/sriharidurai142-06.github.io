@@ -14,20 +14,20 @@
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
 
-  /* ---------- Theme (follows the system until the visitor picks one) ---------- */
+  /* ---------- Theme (dark by default, light on toggle) ---------- */
   var metaTheme = $('meta[name="theme-color"]');
   function applyTheme(t) {
-    root.setAttribute("data-theme", t);
-    if (metaTheme) metaTheme.setAttribute("content", t === "dark" ? "#0e0e0c" : "#f3f1ec");
+    if (t === "light") root.setAttribute("data-theme", "light");
+    else root.removeAttribute("data-theme");
+    if (metaTheme) metaTheme.setAttribute("content", t === "light" ? "#f6f6f9" : "#07080c");
   }
   var stored = null;
   try { stored = localStorage.getItem("theme"); } catch (e) { /* ignore */ }
-  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  applyTheme(stored === "light" || stored === "dark" ? stored : (prefersDark ? "dark" : "light"));
+  applyTheme(stored === "light" ? "light" : "dark");
   var themeBtn = $(".theme-toggle");
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
       applyTheme(next);
       try { localStorage.setItem("theme", next); } catch (e) { /* ignore */ }
     });
@@ -268,9 +268,6 @@
     ticking = false;
     var y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
     nav.classList.toggle("scrolled", y > 10);
-    if (spySections[0] && spySections[0].getBoundingClientRect().top > window.innerHeight * 0.5) {
-      navAnchors.forEach(function (a) { a.classList.remove("active"); });
-    }
     if (progress) progress.style.setProperty("--p", h > 0 ? (y / h).toFixed(4) : 0);
     if (steps && fill) {
       var r = steps.getBoundingClientRect();

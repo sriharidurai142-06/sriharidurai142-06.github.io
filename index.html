@@ -4,27 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Srihari D — AI Enabler · Automation & Dashboards</title>
-  <meta name="description" content="Srihari D, AI Enabler at i-cons Technologies, Coimbatore — data handling, e-commerce operations, image annotation, Power BI dashboards, and the automation tools and internal apps built to speed them up.">
-  <meta name="theme-color" content="#f3f1ec">
+  <meta name="description" content="Srihari D, AI Enabler from Coimbatore — data handling, e-commerce operations, image annotation, Power BI dashboards, and the automation tools and internal apps built to speed them up.">
+  <meta name="theme-color" content="#07080c">
   <meta property="og:title" content="Srihari D — Automation, Tools & Dashboards">
   <meta property="og:description" content="AI Enabler turning manual data work into automated tools, internal apps and Power BI dashboards.">
   <meta property="og:type" content="website">
   <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/css/style.css">
   <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem("theme"); } catch (e) {}
-      if (t !== "light" && t !== "dark") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      document.documentElement.setAttribute("data-theme", t);
-    })();
+    try { if (localStorage.getItem("theme") === "light") document.documentElement.setAttribute("data-theme", "light"); } catch (e) {}
   </script>
 </head>
 <body>
 
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
 <div class="scroll-progress" aria-hidden="true"></div>
 
 <!-- Icon sprite -->
@@ -35,7 +31,6 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
   <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
   <symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
-  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
   <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
@@ -53,13 +48,14 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
   <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-5-6-5M12 19h8"/></symbol>
   <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
   <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
   <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
   <symbol id="i-xbrand" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
 </svg>
 
-<!-- Top bar -->
+<!-- Floating nav -->
 <header class="nav" id="nav">
   <a href="#top" class="brand" aria-label="Srihari D — home"><span class="brand-mark">SD</span><span class="brand-name">Srihari D</span></a>
   <nav class="nav-links" id="nav-links" aria-label="Primary">
@@ -87,46 +83,48 @@
   <!-- Hero -->
   <section class="hero">
     <div class="container">
-      <div class="hero-meta anim d1">
-        <span class="chip"><span class="dot"></span>AI Enabler · i-cons Technologies</span>
-        <span class="meta-item"><svg class="icon"><use href="#i-pin"/></svg>Coimbatore, India</span>
-        <span class="meta-item"><svg class="icon"><use href="#i-clock"/></svg><span><span id="clock">--:--</span> IST</span></span>
-      </div>
+      <span class="chip anim d1"><span class="dot"></span>AI Enabler · Coimbatore, India</span>
       <p class="hello anim d2">Hi, I’m <strong>Srihari D</strong> — data operations, automation &amp; Power BI dashboards.</p>
       <h1 class="anim d3">Turning <s class="strike">manual</s> data work into <em>automated</em> tools.</h1>
       <div class="hero-bottom anim d4">
         <p class="hero-lead" id="hero-lead"></p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#work">See my work <svg class="icon icon-move"><use href="#i-arrow"/></svg></a>
-          <a class="btn" href="https://drive.google.com/file/d/1ID6HR-DVNHcTLL4qpSZx003s7obQQLWp/view?usp=sharing" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download CV</a>
+          <a class="btn" href="https://docs.google.com/document/d/1MfJofHy4WoBG5Cb1n62vxmACg6CjWUeE/edit?usp=drive_link&amp;ouid=115647876659331589131&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download CV</a>
         </div>
       </div>
 
       <div class="bento anim d5">
-        <div class="tile t-term">
+        <div class="tile spot t-term">
           <div class="term-top"><i></i><i></i><i></i><span>~/automation — zsh</span></div>
           <div class="terminal" id="terminal" aria-hidden="true"></div>
         </div>
-        <div class="tile spot t-stat">
+        <div class="tile spot">
           <span class="tile-label"><svg class="icon"><use href="#i-brief"/></svg>Experience</span>
           <div class="spark" aria-hidden="true"><i style="height:30%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:66%"></i><i style="height:78%"></i><i style="height:100%"></i></div>
-          <div class="stat-num">4+<small>yrs</small></div>
+          <div class="stat-num grad-text">4+ yrs</div>
           <p class="stat-sub">in data operations &amp; quality control</p>
         </div>
-        <div class="tile spot t-stat">
+        <div class="tile spot">
           <span class="tile-label"><svg class="icon"><use href="#i-zap"/></svg>Built</span>
           <div class="cat-dots" aria-hidden="true"><i style="background:var(--accent)"></i><i style="background:var(--info)"></i><i style="background:var(--violet)"></i><i style="background:var(--ok)"></i></div>
-          <div class="stat-num">7</div>
+          <div class="stat-num grad-text">7</div>
           <p class="stat-sub">automation tools, apps &amp; frameworks</p>
         </div>
-        <div class="tile t-rot">
+        <div class="tile spot t-loc">
+          <span class="tile-label"><svg class="icon"><use href="#i-pin"/></svg>Based in</span>
+          <span class="pin" aria-hidden="true"></span>
+          <div class="loc-name">Coimbatore, India</div>
+          <div class="clock"><span id="clock">--:--</span> IST · local time</div>
+        </div>
+        <div class="tile spot">
           <span class="tile-label"><svg class="icon"><use href="#i-spark"/></svg>I build</span>
           <span class="rot-word" id="rot-word" data-words="automation pipelines|internal web apps|Power BI dashboards|data QC tools|AI-assisted workflows"><span>automation pipelines</span></span>
         </div>
+        <div class="tile t-marquee">
+          <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
+        </div>
       </div>
-    </div>
-    <div class="ticker anim d5">
-      <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
     </div>
   </section>
 
@@ -139,22 +137,21 @@
       </div>
       <div>
         <div class="about-text reveal">
-          <p>I’m a BCA graduate working as an AI Enabler at i-cons Technologies, with over 4 years of experience in data handling, e-commerce operations, and image annotation.</p>
-          <p>Before my current role, I worked as a Senior Process Associate, focusing on data accuracy, validating workflows, and delivering high-quality outputs while improving turnaround time through structured analysis.</p>
+          <p>I’m a BCA graduate working as an AI Enabler, with over 4 years of experience in data handling, e-commerce operations, and image annotation. Before my current role, I worked as a Senior Process Associate, focusing on data accuracy, validating workflows, and delivering high-quality outputs while improving turnaround time through structured analysis.</p>
           <p>I have practical experience in managing product listings, maintaining catalogs, tracking inventory, and working with structured datasets such as JSON and .tar files. I’ve also worked on image and graph annotation using tools like Adobe Photoshop and annotation platforms.</p>
         </div>
-        <div class="info-grid reveal">
-          <div class="info">
+        <div class="info-grid">
+          <div class="tile spot info reveal">
             <span class="info-ico"><svg class="icon"><use href="#i-mail"/></svg></span>
             <div><small>Email</small><a href="mailto:sriharidurai141@gmail.com">sriharidurai141@gmail.com</a></div>
           </div>
-          <div class="info">
+          <div class="tile spot info reveal">
             <span class="info-ico"><svg class="icon"><use href="#i-cal"/></svg></span>
             <div><small>Birthday</small><time datetime="2001-06-14">June 14, 2001</time></div>
           </div>
-          <div class="info">
+          <div class="tile spot info info-wide reveal">
             <span class="info-ico"><svg class="icon"><use href="#i-brief"/></svg></span>
-            <div><small>Current role</small><span>AI Enabler · i-cons Technologies</span></div>
+            <div><small>Current role</small><span>AI Enabler</span></div>
           </div>
         </div>
       </div>
@@ -168,23 +165,23 @@
         <span class="eyebrow">What I’m doing</span>
         <h2 class="section-title">Day-to-day <em>expertise</em>.</h2>
       </div>
-      <div class="services reveal">
-        <article class="service spot">
+      <div class="services">
+        <article class="tile spot service reveal">
           <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-db"/></svg></span><span class="service-n">01</span></div>
           <h3>Data Handling &amp; Process Support</h3>
           <p>I focus on data handling and process support. My work involves ensuring accuracy, validating workflows, and delivering high-quality outputs. I perform regular quality checks and coordinate with teams to maintain smooth operations. I aim to improve efficiency and reduce turnaround time through structured analysis.</p>
         </article>
-        <article class="service spot">
+        <article class="tile spot service reveal">
           <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-cart"/></svg></span><span class="service-n">02</span></div>
           <h3>E-Commerce Operations</h3>
           <p>I manage e-commerce operations, including product listings, content updates, and catalog maintenance. I ensure pricing, variants, and product details are accurate and up to date. I also support inventory coordination and campaign-based web page creation. My work helps improve product visibility and overall user experience.</p>
         </article>
-        <article class="service spot">
+        <article class="tile spot service reveal">
           <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-image"/></svg></span><span class="service-n">03</span></div>
           <h3>Image Annotation &amp; Data Processing</h3>
           <p>I perform image and graph annotation using tools like Adobe Photoshop and annotation platforms. I work with structured datasets such as JSON and .tar files to reconstruct and validate data. This requires strong attention to detail and consistency. I focus on maintaining high data quality and accuracy.</p>
         </article>
-        <article class="service spot">
+        <article class="tile spot service reveal">
           <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-chart"/></svg></span><span class="service-n">04</span></div>
           <h3>Power BI Dashboard Development</h3>
           <p>I create interactive dashboards using Microsoft Power BI to visualize data and generate insights. I work with datasets to build reports that support decision-making and performance tracking. I focus on clear data representation, user-friendly design, and meaningful analytics. My goal is to turn raw data into actionable insights.</p>
@@ -243,27 +240,24 @@
         <h2 class="section-title">Experience &amp; <em>education</em>.</h2>
       </div>
       <div class="resume-grid">
-        <div class="tile resume-col reveal">
+        <div class="tile spot resume-col reveal">
           <h3><span class="tool-ico"><svg class="icon"><use href="#i-brief"/></svg></span> Experience</h3>
           <div class="tl">
             <div class="tl-item">
               <span class="when">Sep 2026 — Present</span>
               <h4>AI Enabler</h4>
-              <p class="org"><svg class="icon"><use href="#i-building"/></svg>i-cons Technologies</p>
             </div>
             <div class="tl-item muted">
               <span class="when">2024 — Sep 2026</span>
               <h4>Senior Process Associate</h4>
-              <p class="org"><svg class="icon"><use href="#i-building"/></svg>i-cons Technologies</p>
             </div>
             <div class="tl-item muted">
               <span class="when">2022 — 2024</span>
               <h4>Process Associate</h4>
-              <p class="org"><svg class="icon"><use href="#i-building"/></svg>i-cons Technologies</p>
             </div>
           </div>
         </div>
-        <div class="tile resume-col reveal">
+        <div class="tile spot resume-col reveal">
           <h3><span class="tool-ico"><svg class="icon"><use href="#i-grad"/></svg></span> Education</h3>
           <div class="tl">
             <div class="tl-item">
@@ -282,20 +276,20 @@
 
       <div class="tile skills reveal">
         <h3><span class="tool-ico"><svg class="icon"><use href="#i-layers"/></svg></span> My skills</h3>
-        <div class="skill-list">
-          <div class="skill"><div class="skill-top"><span>Data Analysis &amp; Reporting</span><b>80%</b></div><div class="bar"><div class="ring" data-val="80"></div></div></div>
-          <div class="skill"><div class="skill-top"><span>Photoshop</span><b>70%</b></div><div class="bar"><div class="ring" data-val="70"></div></div></div>
-          <div class="skill"><div class="skill-top"><span>E-Commerce Operations</span><b>90%</b></div><div class="bar"><div class="ring" data-val="90"></div></div></div>
-          <div class="skill"><div class="skill-top"><span>WordPress</span><b>50%</b></div><div class="bar"><div class="ring" data-val="50"></div></div></div>
+        <div class="rings">
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="80"></div><div class="ring-val">80%</div></div><span>Data Analysis &amp; Reporting</span></div>
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="70"></div><div class="ring-val">70%</div></div><span>Photoshop</span></div>
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="90"></div><div class="ring-val">90%</div></div><span>E-Commerce Operations</span></div>
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="50"></div><div class="ring-val">50%</div></div><span>WordPress</span></div>
         </div>
       </div>
 
-      <div class="cv-banner reveal">
+      <div class="tile cv-banner reveal">
         <div>
           <h3>Want the full picture?</h3>
           <p>Grab my CV.</p>
         </div>
-        <a class="btn btn-grad" href="https://drive.google.com/file/d/1ID6HR-DVNHcTLL4qpSZx003s7obQQLWp/view?usp=sharing" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download My CV Here</a>
+        <a class="btn btn-grad" href="https://docs.google.com/document/d/1MfJofHy4WoBG5Cb1n62vxmACg6CjWUeE/edit?usp=drive_link&amp;ouid=115647876659331589131&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download My CV Here</a>
       </div>
     </div>
   </section>
@@ -306,14 +300,12 @@
       <div class="contact-hero reveal">
         <span class="eyebrow">Contact</span>
         <h2 class="display">Let’s build something <em>useful</em>.</h2>
-        <div class="contact-sub">
-          <p class="section-lead">Have a repetitive process that eats hours every week, or a dataset that needs a dashboard? Send me a message.</p>
-          <a class="big-mail" href="mailto:sriharidurai141@gmail.com">sriharidurai141@gmail.com <svg class="icon"><use href="#i-arrow-ur"/></svg></a>
-        </div>
+        <p class="section-lead">Have a repetitive process that eats hours every week, or a dataset that needs a dashboard? Send me a message.</p>
+        <a class="big-mail" href="mailto:sriharidurai141@gmail.com">sriharidurai141@gmail.com <svg class="icon"><use href="#i-arrow-ur"/></svg></a>
       </div>
 
       <div class="contact-grid">
-        <form class="tile form reveal" id="contact-form" data-to="sriharidurai141@gmail.com" novalidate>
+        <form class="tile spot form reveal" id="contact-form" data-to="sriharidurai141@gmail.com" novalidate>
           <h3>Contact Form</h3>
           <div class="form-row">
             <div class="field"><label for="f-name">Full name</label><input id="f-name" name="fullname" type="text" required autocomplete="name"></div>
@@ -340,7 +332,7 @@
   <div class="container">
     <div class="footer-mark" aria-hidden="true">Srihari D</div>
     <div class="footer-row">
-      <p>© <span id="year">2026</span> Srihari D · AI Enabler at i-cons Technologies · Coimbatore, India</p>
+      <p>© <span id="year">2026</span> Srihari D · Coimbatore, India</p>
       <a class="back-top" href="#top">Back to top <svg class="icon"><use href="#i-arrow-up"/></svg></a>
     </div>
   </div>
