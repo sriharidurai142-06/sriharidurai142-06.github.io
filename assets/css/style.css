@@ -109,7 +109,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .container { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
 .mono { font-family: var(--font-mono); }
 .icon { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.section-title em, .display em, h1 em { font-style: normal; color: var(--accent); }
+.section-title em, .display em, .headline em { font-style: normal; color: var(--accent); }
 
 .scroll-progress {
   position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 120;
@@ -239,10 +239,13 @@ section:not(.hero) > .container { border-top: 1px solid var(--border); padding-t
 .hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
 .meta-item { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 12.5px; color: var(--text-2); }
 .meta-item .icon { width: 15px; height: 15px; color: var(--text-3); }
-.hello { margin-top: clamp(28px, 4vw, 44px); font-size: clamp(17px, 1.8vw, 20px); color: var(--text-2); }
+.hello {
+  margin-top: clamp(28px, 4vw, 44px); font-family: var(--font-sans); font-size: clamp(17px, 1.8vw, 20px);
+  font-weight: 400; letter-spacing: 0; line-height: 1.5; color: var(--text-2);
+}
 .hello strong { color: var(--text); font-weight: 600; }
-.hero h1 {
-  margin-top: 14px; font-size: clamp(50px, 9.4vw, 144px); font-weight: 600;
+.hero .headline {
+  margin-top: 14px; font-family: var(--font-display); font-size: clamp(50px, 9.4vw, 144px); font-weight: 600;
   letter-spacing: -.055em; line-height: .9; max-width: 14ch;
 }
 .strike { position: relative; text-decoration: none; color: var(--text-3); white-space: nowrap; }
